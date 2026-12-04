@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-05",
+  "title": "Fed Watch 聯準會動向 — 12月5日（六）",
+  "type": "daily-reports",
+  "source": "fed-watch",
+  "keyThemes": [
+    "BLS 11 月就業報告顯示非農就業減少 6,000、失業率 4.0%；9、10 月合計下修 78,000。",
+    "Fed 官方日曆截至 12/4 未見新的 FOMC 決策、聲明、SEP、紀要、貨幣政策證詞或利率指引演說；10/28 的維持利率決定仍為基準。",
+    "可核驗的二手期貨衍生與 Kalshi 訊號均仍以 12/9 升息 25bp 為主情境，但這不是 CME 原始即時表，且不是 FOMC 承諾。",
+    "媒體報導稱疲弱就業數據發布後 10 年期殖利率走低，且交易員縮減較大幅度升息的尾端定價；此為市場反應敘事。"
+  ],
+  "stats": {
+    "total": 1,
+    "premium": 0,
+    "market": 1,
+    "geopolitics": 0,
+    "withImages": 0,
+    "premarket": 0,
+    "fedWatch": 1
+  },
+  "sections": [
+    {
+      "title": "Fed Watch｜今日重點摘要",
+      "icon": "🏛️",
+      "content": "【已確認事實】擷取於 2026-12-05 05:59 台北（12/4 16:59 EST）。BLS 12/4 08:30 EST 發布 11 月 Employment Situation：非農就業月減 6,000，失業率 4.0%，平均時薪月增 0.2%、年增 3.0%；9 月與 10 月就業增幅合計下修 78,000。Fed 12 月官方日曆與 FOMC 日程截至本擷取點未見新的 FOMC 決策、聲明、SEP、紀要、國會貨幣政策證詞或具近期利率指引的演說。政策基準仍為 10/28 的 10–2 決定：目標區間 3.75%–4.00%，Cook 與 Hammack 異議、偏好升息 25bp。\n\n【來源觀點】AP 報導把弱於預期的就業數據與 10 年期殖利率由發布前 5.07% 降至 5.01% 相連結，並稱交易員降低較大幅度升息的尾端機率；這是媒體的市場反應敘事，不能取代指定 Yahoo 行情快照。\n\n【本報分析】就業數據偏弱與失業率下滑、薪資仍正成長並存，未單獨決定下週利率行動。市場仍把 25bp 升息視為主情境，但決策前 CPI 將在會後發布，委員會的通膨評估、勞動市場風險與金融條件仍須分開觀察。"
+    },
+    {
+      "title": "Fed Watch｜即時市場儀表板",
+      "icon": "📊",
+      "type": "table",
+      "headers": ["項目／指定代號", "可核驗快照（市場日）", "日變動", "來源／限制"],
+      "rows": [
+        ["3 個月殖利率（Yahoo ^IRX）", "無可核驗快照", "無可核驗快照", "12/5 05:59 台北嘗試 Yahoo chart 端點不可由本環境存取；不以估計值替代。"],
+        ["5 年殖利率（Yahoo ^FVX）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取；^FVX 為 5 年期，非 2 年期。"],
+        ["10 年殖利率（Yahoo ^TNX）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取；AP 報導數字不冒充 Yahoo 快照。"],
+        ["30 年殖利率（Yahoo ^TYX）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取。"],
+        ["2 年殖利率（可靠官方補充）", "無可核驗快照", "無可核驗快照", "Treasury 官方頁可確認 12/4 為有效日，但本環境未取得可保存的數值列；不沿用舊值。"],
+        ["美元指數（Yahoo DX-Y.NYB）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取。"],
+        ["VIX（Yahoo ^VIX）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取。"],
+        ["聯邦基金期貨（Yahoo ZQ=F）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取；不轉換為 FedWatch 機率。"],
+        ["當期聯邦基金期貨（Yahoo ZQZ26.CBT）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取；不以第三方數字冒充 Yahoo 快照。"],
+        ["SOFR 期貨（Yahoo SR1=F）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取。"],
+        ["SOFR 期貨（Yahoo SR3=F）", "無可核驗快照", "無可核驗快照", "Yahoo chart 端點不可由本環境存取。"]
+      ],
+      "analysis": "所有指定 Yahoo 快照均無法由本環境保存；因此不做未被資料支持的日變動、跨資產比較或因果歸因。"
+    },
+    {
+      "title": "Fed Watch｜利率路徑與 FedWatch",
+      "icon": "📈",
+      "content": "【原始方法】CME FedWatch 以 30-Day Fed Funds（ZQ）期貨、100 減期貨價格所得的月平均 EFFR、會議日前後日數與 25bp 離散情境估計機率。CME 方法頁可核驗，但即時嵌入機率表本輪不能保存。\n\n【可核驗二手／衍生讀值】cdes（頁面擷取 12/5、資料為 12/4 收盤；非 CME 原始）明示其以 CME FedWatch 方法與延遲 Yahoo 資料計算：12/9 決策的期貨衍生讀值為 25bp 升息 100%，同頁 Kalshi 為 25bp 升息 94%。PredictionMarketsPicks（12/4 16:00 EST；非 CME 原始）摘要為 Kalshi 升息 97%、維持 2%、降息 1%，其快答並列 25bp 升息 95%、50bp 升息 2%；該頁不同表格的四捨五入與逐檔合約列有差異，故不混合成單一精確機率。\n\n【交叉檢核】期貨衍生訊號與 Kalshi 預測市場是可分辨的兩個訊號，且 cdes 與 PredictionMarketsPicks 的方向都指向升息，因此只可稱「升息、尤其 25bp，為主情境」已交叉驗證。精確的 25bp／50bp 分配有來源與顯示口徑差異，應視為分歧。Yahoo ZQ／SOFR 沒有可核驗價格，且未具完整合約月、到期日與日數／EFFR 假設，故不自行換算精確 FedWatch 機率。"
+    },
+    {
+      "title": "Fed Watch｜官員立場追蹤（2026 實際投票委員）",
+      "icon": "🗣️",
+      "type": "table",
+      "headers": ["委員／職位", "投票權", "立場標示", "最近可核驗談話／異議／投票（日期）", "來源連結與判定理由"],
+      "rows": [
+        ["Kevin Warsh／理事會主席、FOMC 主席", "有", "中立／資料依賴（未更新）", "10/28：支持維持目標區間；11/16 AI 談話未談近期利率。", "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm；正式投票優先。"],
+        ["John C. Williams／紐約聯儲總裁、副主席", "有", "鷹派／漸進（未更新）", "11/18：稱不認為情勢需要 dramatic action。", "https://www.axios.com/2026/11/18/interest-rates-new-york-fed；二手轉述。"],
+        ["Michael S. Barr／理事", "有", "鷹派／資料依賴（未更新）", "11/18：通膨過高；若經濟依預測演進，進一步升息將合宜。", "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm；官方、具條件談話。"],
+        ["Michelle W. Bowman／理事、副主席（監管）", "有", "鷹派／轉強（未更新）", "12/1：監管證詞；本窗口未見貨幣政策訊號。最近利率訊號仍為 11/10。", "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm；本窗口無利率指引。"],
+        ["Lisa D. Cook／理事", "有", "鷹派／轉強（未更新）", "11/20：重申 10/28 異議，偏好升息 25bp。", "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm；官方個人談話及異議。"],
+        ["Beth M. Hammack／克里夫蘭聯儲總裁", "有", "鷹派／漸進（未更新）", "10/28：異議，主張升息 25bp；11/12 偏好較小、較頻繁升幅。", "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm；正式異議優先。"],
+        ["Philip N. Jefferson／理事、副主席", "有", "中立／資料依賴（未更新）", "11/19：衝擊下政策須按雙重使命及風險校準。", "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm；未指定 12 月幅度。"],
+        ["Neel Kashkari／明尼阿波利斯聯儲總裁", "有", "鷹派／資料依賴（未更新）", "10/28：支持維持目標區間。", "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm；窗口無更新。"],
+        ["Lorie K. Logan／達拉斯聯儲總裁", "有", "鷹派／轉強（未更新）", "11/10：預期至少還需兩次各 25bp 升息。", "https://www.dallasfed.org/news/speeches/logan/2026/lkl261110；官方演說。"],
+        ["Anna Paulson／費城聯儲總裁", "有", "鷹派／漸進（未更新）", "11/10：潛在通膨仍高於目標，支持漸進升息。", "https://apnews.com/article/1318a1694472e2926e0a4ab5d8ca6457；AP 摘要。"],
+        ["Jerome H. Powell／理事", "有", "鷹派／資料依賴（未更新）", "10/28：支持維持目標區間。", "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm；窗口無更新。"],
+        ["Christopher J. Waller／理事", "有", "鷹派／主張加速（未更新）", "11/18：受訪稱支持 12 月升息 50bp。", "https://apnews.com/article/9e72f3b6e3484173471cc382d6918de0；AP 對 CNBC 訪談的二手轉述。"]
+      ],
+      "analysis": "名單依 10/27–28 紀要的 2026 實際投票委員。本窗口未見新的個人政策談話、異議或投票，故保留既有判定並標示未更新；個人立場不等同 10–2 的委員會共識。"
+    },
+    {
+      "title": "Fed Watch｜市場影響",
+      "icon": "🌐",
+      "content": "【可核驗事實】BLS 11 月報告的非農就業為 -6,000，失業率為 4.0%，前兩個月合計下修 78,000。Fed 尚未對此數據發布新的利率決定。\n\n【來源觀點】AP 報導稱，數據發布後 10 年期殖利率由 5.07% 降至 5.01%，交易員也降低原先對較大幅度升息的些微定價；該文章並報導 AI／晶片股走跌。這支持「當日市場把疲弱就業視為降低緊縮急迫性的一項訊號」的媒體敘事，但不證明唯一因果，且非本報指定 Yahoo 快照。\n\n【情境分析】若下週決策前市場維持 25bp 升息為主情境，短端美債與美元對通膨／官員訊息仍可能敏感；若疲弱就業訊號持續，長債、黃金與高久期股票可能受惠於較小幅度升息或後續路徑下修的預期。美股、黃金與主要風險資產的實際反應仍受 AI 評價、能源與風險偏好等因素共同影響。"
+    },
+    {
+      "title": "Fed Watch｜未來重要日期",
+      "icon": "📅",
+      "type": "table",
+      "headers": ["日期／時間（美東；台北）", "事件", "官方來源與意義"],
+      "rows": [
+        ["12/8–9（決策 12/9 14:00 EST；台北 12/10 03:00）", "FOMC 例會與 SEP", "Federal Reserve；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"],
+        ["12/10 08:30 EST；12/10 21:30", "11 月 CPI", "BLS；https://www.bls.gov/schedule/2026/12_sched_list.htm"],
+        ["12/15 08:30 EST；12/15 21:30", "11 月 PPI", "BLS；https://www.bls.gov/schedule/2026/12_sched_list.htm"],
+        ["12/23 08:30 EST；12/23 21:30", "11 月 Personal Income and Outlays／PCE", "BEA；https://www.bea.gov/news/schedule/full"],
+        ["12/30 14:00 EST；12/31 03:00", "12/8–9 FOMC 會議紀要", "Federal Reserve；https://www.federalreserve.gov/newsevents/2026-December.htm"]
+      ],
+      "analysis": "12 月美東為 EST，台北較美東快 13 小時；日期與時間均依官方日程。"
+    },
+    {
+      "title": "Fed Watch｜資料來源與取用規則",
+      "icon": "🔗",
+      "type": "news",
+      "items": [
+        {"headline": "BLS｜11 月 Employment Situation", "content": "官方 12/4 發布：非農 -6,000、失業率 4.0%、平均時薪月增 0.2%、年增 3.0%；9、10 月合計下修 78,000。", "url": "https://www.bls.gov/news.release/empsit.nr0.htm", "tags": "官方 就業"},
+        {"headline": "Federal Reserve｜12 月行事曆與 FOMC 日程", "content": "官方政策優先；12/8–9 為下次 FOMC，12/9 14:00 EST 公布決策並開記者會。", "url": "https://www.federalreserve.gov/newsevents/2026-December.htm", "tags": "官方 FOMC"},
+        {"headline": "Federal Reserve｜10/27–28 FOMC 紀要", "content": "仍為政策基準：3.75%–4.00%、10–2；Cook 與 Hammack 異議主張升息 25bp。", "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm", "tags": "官方 FOMC"},
+        {"headline": "Yahoo Finance｜指定市場代號", "content": "^IRX、^FVX（5 年，非 2 年）、^TNX、^TYX、DX-Y.NYB、^VIX、ZQ=F、ZQZ26.CBT、SR1=F、SR3=F 均無可保存快照，不以估計值填補。", "url": "https://finance.yahoo.com/quote/%5EIRX/", "tags": "行情 Yahoo Finance 限制"},
+        {"headline": "U.S. Treasury｜Daily Treasury Par Yield Curve Rates", "content": "官方頁可確認 12/4 有效日與方法，但本環境未取得可保存的數值列，未列 2 年期數值。", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates", "tags": "官方 殖利率補充 限制"},
+        {"headline": "CME Group｜FedWatch 方法", "content": "使用 30-Day Fed Funds futures、月平均 EFFR、會議日前後日數及 25bp 假設；即時表不可保存。", "url": "https://www.cmegroup.com/articles/2023/understanding-the-cme-group-fedwatch-tool-methodology.html", "tags": "方法 限制"},
+        {"headline": "替代讀值｜cdes", "content": "12/4 收盤的期貨衍生與 Kalshi 讀值；明示採 CME FedWatch 方法與延遲 Yahoo 資料，非 CME 原始表。", "url": "https://cdes.com/dashboards/fed-rates", "tags": "市場輔助 二手／衍生"},
+        {"headline": "替代讀值｜PredictionMarketsPicks", "content": "12/4 16:00 EST 的 Kalshi、Polymarket 與期貨衍生資料；非 CME 原始表，頁內口徑差異已揭露。", "url": "https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026", "tags": "市場輔助 二手／衍生"},
+        {"headline": "AP｜就業數據後的市場反應", "content": "媒體報導 10 年殖利率發布後下降、交易員收斂較大幅度升息尾端定價；僅作來源觀點。", "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d", "tags": "媒體 市場反應"}
+      ]
+    }
+  ]
+}
