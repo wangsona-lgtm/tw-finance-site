@@ -1,24 +1,55 @@
 {
   "date": "2026-12-05",
-  "title": "Fed Watch 聯準會動向 — 12月5日（六）",
+  "title": "Fed Watch 聯準會動向 + ZeroHedge 每日導讀 — 12月5日（六）",
   "type": "daily-reports",
-  "source": "fed-watch",
+  "source": "fed-watch+zerohedge",
   "keyThemes": [
     "BLS 11 月就業報告顯示非農就業減少 6,000、失業率 4.0%；9、10 月合計下修 78,000。",
     "Fed 官方日曆截至 12/4 未見新的 FOMC 決策、聲明、SEP、紀要、貨幣政策證詞或利率指引演說；10/28 的維持利率決定仍為基準。",
     "可核驗的二手期貨衍生與 Kalshi 訊號均仍以 12/9 升息 25bp 為主情境，但這不是 CME 原始即時表，且不是 FOMC 承諾。",
-    "媒體報導稱疲弱就業數據發布後 10 年期殖利率走低，且交易員縮減較大幅度升息的尾端定價；此為市場反應敘事。"
+    "媒體報導稱疲弱就業數據發布後 10 年期殖利率走低，且交易員縮減較大幅度升息的尾端定價；此為市場反應敘事。",
+    "ZeroHedge 的美股收盤整理將疲弱美國就業、AI 成長疑慮與科技股賣壓並列；其中個別公司報導與因果關係仍待獨立驗證。",
+    "原油市場的『供給過剩』敘事升溫，雖有中東供應與航運不確定性，明年供需平衡仍是油價與能源股的關鍵變數。",
+    "Tesla 對 Cybertruck 2.0、Robotaxi、Optimus 與 SpaceX 合併的訊息，反映公司估值敘事持續轉向自動駕駛與機器人，惟多項目標尚屬管理層或分析師觀點。"
   ],
   "stats": {
-    "total": 1,
+    "total": 4,
     "premium": 0,
-    "market": 1,
+    "market": 4,
     "geopolitics": 0,
     "withImages": 0,
     "premarket": 0,
-    "fedWatch": 1
+    "fedWatch": 1,
+    "zerohedge": 3
   },
   "sections": [
+    {
+      "title": "美國就業意外轉弱、AI 疑慮加劇：科技股承壓，公債與黃金走強",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 轉載 Newsquawk 的 12 月 4 日美股收盤整理稱，美國 11 月非農就業減少 6,000，低於市場預期的增加 90,000；失業率則降至 4.0%，參與率下滑。該文描述科技類股下挫、那斯達克相對疲弱，而公債、黃金獲支持，美元與原油走弱；並提到市場報導 OpenAI 未達內部營收目標、Nvidia 可能延後 10-Q 均加重 AI 類股壓力。 【來源觀點】原文將當日價格變動與就業數據及 AI 成長疑慮相連結；個別公司傳聞、財報時程與市場走勢的因果尚未由公司正式公告或完整市場資料證實。 【本報分析】弱於預期的就業數據可能降低更激進緊縮的市場定價，但不必然改變 Fed 對通膨的判斷；若高估值 AI 類股同時面臨基本面疑慮，指數層面的波動可能放大。 【可能影響】美國科技股與半導體、長天期美債、美元、黃金、加密資產及台灣 AI 供應鏈評價。 【值得留意】12 月 FOMC 決策與會後訊息、美國 CPI、Nvidia 正式申報及 OpenAI／相關企業的可驗證營運資訊。",
+      "url": "https://www.zerohedge.com/markets/stocks-hit-more-tech-woes-while-bonds-rally-weak-jobs-report-newsquawk-us-market-wrap",
+      "timestamp": "2026-12-04",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "油市『供給過剩』敘事升溫：供需預估與中東風險的兩面拉鋸",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 報導，布蘭特原油走向每桶約 90 美元、WTI 約 82 美元，市場對全球供給過剩的討論升溫。文章轉述 Macquarie 策略師預期明年全球供給可能較需求多約每日 300 萬桶，並將其平均布蘭特預測下調至 78 美元；同時也提到中東出口恢復、庫存增加與荷姆茲海峽情勢的不確定性。 【來源觀點】上述供給過剩規模與價格預測為分析師估計，不是已實現結果；原文也承認地緣政治升級不能排除。 【本報分析】油市目前同時受制於明年供需餘裕的預期與運輸／出口中斷風險；兩者任一方向出現新事實，都可能使近月油價對遠期基本面的折價快速改變。 【可能影響】Brent、WTI、能源股、油服與煉油類股、通膨預期、航空與運輸成本。 【值得留意】OPEC+ 的供給決策、IEA 月報、實際中東出口與美國商業原油庫存，以及荷姆茲航運狀態。",
+      "url": "https://www.zerohedge.com/energy/oil-surplus-narrative-mentions-news-cycle-hits-record-wall-street-warns",
+      "timestamp": "2026-12-04",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "Tesla 估值敘事轉向：Cybertruck V2、機器人與 SpaceX 合併仍有執行風險",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 報導，Tesla 執行長 Musk 在 X 提到未來可能以 SI 與 Optimus 製造可高度客製化的 Cybertruck V2；報導亦引述董事長 Denholm 在股東會表示與 SpaceX 的合併討論仍在進行、尚未達成協議且無法保證完成。文章轉述投資人與券商對無人駕駛里程、Cybercab 車隊、Optimus 營收占比與量產時程的看法。 【來源觀點】原文及其引述的分析師把重點放在自動駕駛、機器人及潛在合併的上行空間；這些多為公司願景、分析師預估或預測市場機率，不能當作已確定的營收、產能或交易。 【本報分析】Tesla 的評價重心持續由傳統電動車銷量延伸至軟體與機器人選項價值，因而對技術驗證、資本支出、法規與任何合併條件更敏感。 【可能影響】Tesla、電動車及自動駕駛供應鏈、機器人相關股、SpaceX 相關預期，以及成長股風險偏好。 【值得留意】Tesla 與 SpaceX 的正式公告、Cybercab／Optimus 的量產與法規進度、Tesla 財報中的汽車毛利與資本支出，以及自動駕駛安全資料。",
+      "url": "https://www.zerohedge.com/technology/deepwaters-munster-calls-tesla-shareholder-meeting-largely-non-event-highlights-key",
+      "timestamp": "2026-12-04",
+      "images": [],
+      "premium": false
+    },
     {
       "title": "Fed Watch｜今日重點摘要",
       "icon": "🏛️",
