@@ -1,24 +1,55 @@
 {
   "date": "2026-12-06",
-  "title": "Fed Watch 聯準會動向 — 12月6日（日）",
+  "title": "Fed Watch 聯準會動向 + ZeroHedge 每日導讀 — 12月6日（日）",
   "type": "daily-reports",
-  "source": "fed-watch",
+  "source": "fed-watch+zerohedge",
   "keyThemes": [
     "Fed 官方索引與 12 月日曆截至 12/5 未見新 FOMC 決策、聲明、SEP、紀要或近期利率指引談話；10/28 維持利率決定仍為基準。",
     "11 月就業報告的非農 -6,000、失業率 4.0% 與前兩月合計下修 78,000，仍是決策前最新官方勞動市場訊號。",
     "可核驗二手期貨／OIS 衍生與 Kalshi 訊號均指向 12/9 升息、25bp 為主情境；不是 CME 原始即時表或 FOMC 承諾。",
-    "指定 Yahoo 行情與 Treasury 數值列均無可保存快照，儀表板不填估計值。"
+    "指定 Yahoo 行情與 Treasury 數值列均無可保存快照，儀表板不填估計值。",
+    "ZeroHedge 報導比特幣跌破 4.2 萬美元、槓桿清算升高；所稱 P=BQP 消息已遭 OpenAI 人員否認，不能視為密碼學已遭破解。",
+    "ZeroHedge 轉載市場報導稱 AI 營收疑慮使台灣與南韓 AI 敏感市場在技術壓力位反轉；這是市場評論，仍須以公司基本面與官方數據檢驗。",
+    "荷姆茲海峽多艘油輪爆炸的敘事來自伊朗革命衛隊與國營媒體；航運中斷與油價影響需等待獨立船舶、保險與官方資訊核實。"
   ],
   "stats": {
-    "total": 1,
+    "total": 4,
     "premium": 0,
-    "market": 1,
-    "geopolitics": 0,
+    "market": 3,
+    "geopolitics": 1,
     "withImages": 0,
     "premarket": 0,
-    "fedWatch": 1
+    "fedWatch": 1,
+    "zerohedge": 3
   },
   "sections": [
+    {
+      "title": "加密槓桿急凍：比特幣跌破 4.2 萬美元，但『密碼學已破解』未獲證實",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 稱，比特幣在 12 月 5 日一度跌破 42,000 美元；文章援引 CoinGlass，指當日加密資產清算接近 34 億美元，並描述市場將賣壓與一則關於 P=BQP 的未具名消息、停損觸發及近期 AI／密碼學焦慮相連結。 【來源觀點】原文同時載明，OpenAI 現任研究人員否認有該證明；文中對演算法、停損與市場動機的判讀屬作者敘事，並非已證實的因果或資安事件。 【本報分析】即使技術謠言未獲證實，也可能在高槓桿與流動性薄弱時放大短期波動；風險評估應把價格／清算事實，與「加密技術已遭破解」的未證實說法切開。 【可能影響】比特幣、以太幣、加密交易所與礦業股、持有加密資產的企業，以及高風險資產情緒。 【值得留意】交易所與鏈上資料的清算／資金流、Bitcoin Core 的後量子升級提案、可信技術團隊或官方機構對安全主張的可驗證聲明。",
+      "url": "https://www.zerohedge.com/markets/crypto-cataclysm-bitcoin-crashes-below-42k-pharma-bros-pbqp-scoop-unleashes-second-biggest",
+      "timestamp": "2026-12-05",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "AI 營收疑慮觸及台韓市場：技術反轉不等於基本面結論",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 刊載 The Market Ear 評論稱，台灣與南韓這兩個 AI 敏感度較高的股市在主要技術壓力位附近反轉，背景是對 AI 營收的新增疑慮；文章亦提到外資買盤擴大與波動仍相對平穩。 【來源觀點】這是市場通訊／技術分析的觀點，不代表 ZeroHedge 編輯立場，也不能據此推定個別 AI 公司營收或整體產業需求已轉弱。 【本報分析】對台灣市場而言，AI 供應鏈的高估值使訂單、雲端資本支出與終端需求的任何可驗證變化都可能牽動股價；技術面轉折適合視作風險監測訊號，而非取代公司財報與接單資料。 【可能影響】台股與韓股 AI／半導體類股、台積電供應鏈、記憶體、伺服器與網通設備，以及區域風險偏好。 【值得留意】主要雲端業者的資本支出與營收指引、台韓公司月營收／財報、外資資金流與半導體終端需求資料。",
+      "url": "https://www.zerohedge.com/the-market-ear/ai-revenue-scare-just-hit-worlds-most-ai-sensitive-markets",
+      "timestamp": "2026-12-04",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "荷姆茲油輪事件升溫：油價風險溢價取決於可核實的航運中斷程度",
+      "category": "geopolitics",
+      "summary": "【原文報導】ZeroHedge 報導伊朗革命衛隊海軍宣稱，荷姆茲海峽東部有五艘油輪起火，並稱事件涉及關閉追蹤設備與船對船轉運；文中另轉述伊朗國營媒體與伊朗外長的說法。 【來源觀點】此事件的主張主要來自衝突當事方及其國營媒體，原文未提供可獨立驗證的船舶身分、損害或供給中斷量；因此不宜把宣稱直接視為已確定事實。 【本報分析】若事件獲獨立航運追蹤、保險或政府通報證實，將提高航運保費、繞行成本與近月原油風險溢價；反之，未經核實的戰時消息本身也可能造成短線油價波動。 【可能影響】Brent、WTI、油輪運費與保險、能源股、航空與運輸成本，以及通膨預期。 【值得留意】UKMTO／聯軍或沿岸國通報、衛星與船舶追蹤資料、保險費率、實際裝運量及 OPEC+ 供給政策。",
+      "url": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
+      "timestamp": "2026-12-05",
+      "images": [],
+      "premium": false
+    },
     {
       "title": "Fed Watch｜今日重點摘要",
       "icon": "🏛️",
