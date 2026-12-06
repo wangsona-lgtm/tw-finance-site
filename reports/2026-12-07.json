@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "title": "ZeroHedge 每日導讀 — 12月7日（一）",
+  "type": "daily-reports",
+  "source": "zerohedge",
+  "keyThemes": [
+    "市場對 AI 基礎設施供應鏈的焦點，正由短期盈餘轉向 2028 年超大規模雲端業者資本支出的增速與半導體利潤率。",
+    "AI 與密碼學的傳聞已造成加密資產大幅波動；OpenAI 與 Anthropic 的聯合聲明稱其發現並非對大眾的即時威脅。",
+    "美國新電力許可法將資料中心的增量電網成本與提前退出風險更多留在業者端，實際影響仍取決於後續費率與合約。"
+  ],
+  "stats": {
+    "total": 3,
+    "premium": 0,
+    "market": 3,
+    "geopolitics": 0,
+    "withImages": 0,
+    "premarket": 0,
+    "zerohedge": 3
+  },
+  "sections": [
+    {
+      "title": "AI 資本支出若趨平：市場開始重估 2028 年的盈餘延續性",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 引述 Goldman Sachs 策略師 Ben Snider 的研究，稱 S&P 500 第三季 EPS 年增 37%，但自 10 月高點以來 AI 基建股表現明顯落後；文中列出市場共識的超大規模雲端業者資本支出，預估 2028 年由 2027 年的 1.395 兆美元僅增至 1.482 兆美元，年增約 6%。【來源觀點】原文把此情境解讀為市場擔憂 AI 供應商在資本支出增速放緩時，營收與高利潤率難以延續；這是券商研究與作者的市場詮釋，不是已實現的盈餘結果。【本報分析】對半導體、伺服器與網通供應鏈而言，投資金額仍高並不保證收入增速不變；應把『資本支出水準』和『資本支出年增率』分開評估，並以雲端業者指引及供應商財報驗證。 【可能影響】美國科技與半導體股、台灣 AI 供應鏈、資料中心設備、長天期成長股與相關信用利差。 【值得留意】主要雲端業者的資本支出與自由現金流指引、晶片供給與價格、訂單能見度，以及 2028 年 EPS 預估修正。",
+      "url": "https://www.zerohedge.com/markets/what-happens-sp-earnings-when-ai-capex-stops-growing-goldman-runs-numbers",
+      "timestamp": "2026-12-06",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "AI／加密通訊焦慮：價格衝擊不能當作『加密已被破解』的證據",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 報導，美國政府據稱要求部分 AI 實驗室暫停或縮小密碼學研究；文章並稱比特幣在 12 月 5 日一度跌至 41,985 美元。文內同時指出 OpenAI 研究主管否認已證明 P=BQP，而 Anthropic 與 OpenAI 的聯合聲明稱其發現不是對公眾的即時威脅。【來源觀點】文章引述政治人物、媒體報導、社群貼文及未具名消息，並延伸到 NSA 標準與中國研發競爭；這些推論和事件間的因果關係不應視為已獨立驗證的資安結論。【本報分析】加密資產及資安相關股票可能先受技術傳聞、槓桿與流動性影響，再等待可信技術細節與官方說明釐清。風控上應把已觀察到的市場波動，與未證實的破解主張嚴格區分。 【可能影響】比特幣與其他加密資產、交易所及礦業股、資安股、黃金與高風險資產情緒。 【值得留意】AI 實驗室與 NIST／政府的可驗證公告、後量子密碼遷移時程、鏈上槓桿及交易所清算資料。",
+      "url": "https://www.zerohedge.com/markets/its-about-keeping-it-you-massie-warns-ai-will-expose-nsas-secret-encryption-backdoors-labs",
+      "timestamp": "2026-12-06",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "資料中心電力成本誰負擔：新法降低成本轉嫁，但合約執行是關鍵",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 轉載 PJ Media 作者 David Manney 的文章，稱美國總統於 12 月 3 日簽署的許可法，要求公用事業在資料中心業者提前停止購電時，仍可向業者追收為其新增的零售端服務成本，並要求事前提供合理財務保證或出資。【來源觀點】原文主張，此規則為一般用戶提供底線保護，但也指出實際歸屬要取決於哪些設備升級本來就需要、哪些是新增大型負載造成；其對地方與電網政策的評價屬評論。【本報分析】這是 AI 資本支出的一項成本與執行風險，而非立即改變所有資料中心電價的事件。若地方費率、併網與長約條款落實，公用事業、資料中心營運商及用電戶之間的成本分配將更清楚。 【可能影響】美國公用事業、輸配電與儲能設備、資料中心營運商、雲端業者，以及高耗電 AI 基建專案。 【值得留意】FERC 後續規則、區域電網接案條款、資料中心長期購電／財務保證安排，以及建設計畫是否延期或縮減。",
+      "url": "https://www.zerohedge.com/political/trump-signed-permitting-law-so-now-who-pays-data-center-power",
+      "timestamp": "2026-12-06",
+      "images": [],
+      "premium": false
+    }
+  ]
+}
