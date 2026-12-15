@@ -1,21 +1,26 @@
 {
   "date": "2026-12-15",
-  "title": "ZeroHedge 每日導讀 — 12月15日（二）",
+  "title": "Fed Watch 聯準會動向 + ZeroHedge 每日導讀 — 12月15日（二）",
   "type": "daily-reports",
-  "source": "zerohedge",
+  "source": "fed-watch+zerohedge",
   "keyThemes": [
     "AI 基建交易的焦點延伸至雲端業者的自由現金流、訂單可撤銷性與供應商融資，而不只是營收成長。",
     "超大型資料中心計畫的土地許可不等於可即時取電；輸電、電網監管與成本分攤仍是專案實現的關鍵。",
-    "科技與 AI 融資疑慮可透過股市、美元、美債與信用市場同時反映，需將單日市場波動與基本面訊號分開判讀。"
+    "科技與 AI 融資疑慮可透過股市、美元、美債與信用市場同時反映，需將單日市場波動與基本面訊號分開判讀。",
+    "截至美東 12/14 20:08，Fed 官方日曆未見新的 FOMC 決策、聲明、SEP、會議紀要、貨幣政策談話或證詞；12/9 的 25bp 升息仍為政策基準。",
+    "11 月 PPI 預定美東 12/15 08:30 發布，尚未進入本輪資料窗口；不可把排程視為已發布數據。",
+    "可保存的官方補充資料顯示 12/11 2 年期國債殖利率為 4.74%，較 12/10 低 4bp；指定 Yahoo 行情沒有完整可核驗快照。",
+    "CME FedWatch 原始即時表無法保存；SOG Capital 12/12 的二手 CME 引用顯示市場傾向 1 月再升息，但它不是 CME 原始讀值，也不能與同源資料宣稱獨立交叉驗證。"
   ],
   "stats": {
-    "total": 3,
+    "total": 4,
     "premium": 0,
     "market": 3,
     "geopolitics": 0,
     "withImages": 0,
     "premarket": 0,
-    "zerohedge": 3
+    "zerohedge": 3,
+    "fedWatch": 1
   },
   "sections": [
     {
@@ -44,6 +49,317 @@
       "timestamp": "2026-12-14",
       "images": [],
       "premium": false
+    },
+    {
+      "title": "Fed Watch｜今日重點摘要",
+      "icon": "🏛️",
+      "content": "【已確認事實】擷取於 2026-12-15 09:08 台北（12/14 20:08 EST）。Federal Reserve 的新聞與 12 月日曆顯示，12/14 僅有例行 CP、H.10 與 H.15 發布，未見新的 FOMC 決策、聲明、SEP、會議紀要、貨幣政策談話或證詞。政策基準仍為 12/9 FOMC 的 12–0 決議：目標區間上調 25bp 至 4.00%–4.25%，IORB 自 12/10 起為 4.15%。BLS 排定的 11 月 PPI 將於 12/15 08:30 EST 發布，尚未在本報窗口內。\n\n【來源觀點】SOG Capital 的 Macro Policy Tracker（頁面標示 12/12 GMT 更新）以 CME FedWatch 為來源，列下一次 1 月會議為升息 80.4%、不變 19.6%。這是二手引用、且非 CME 可保存原始即時表，僅可作方向性參考。\n\n【本報分析】決策後週末至週一美東晚間沒有新的官方利率訊號。PPI 與 12/23 PCE 是近期檢驗通膨壓力的關鍵資料；市場對 1 月的定價不是委員會承諾，且應與下一次聲明、數據及官員發言分開解讀。"
+    },
+    {
+      "title": "Fed Watch｜即時市場儀表板",
+      "icon": "📊",
+      "type": "table",
+      "headers": [
+        "項目／指定代號",
+        "可核驗快照（市場日）",
+        "日變動",
+        "來源／限制"
+      ],
+      "rows": [
+        [
+          "3 個月殖利率（Yahoo ^IRX）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得 Yahoo 指定頁的完整、可保存快照；不以估計值替代。"
+        ],
+        [
+          "5 年殖利率（Yahoo ^FVX）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "^FVX 為 5 年期，非 2 年期；無完整可保存 Yahoo 快照。"
+        ],
+        [
+          "10 年殖利率（Yahoo ^TNX）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "Yahoo 搜尋結果僅提供非當日的歷史片段，非本輪可核驗快照。"
+        ],
+        [
+          "30 年殖利率（Yahoo ^TYX）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得完整、可保存 Yahoo 快照。"
+        ],
+        [
+          "2 年殖利率（美國財政部補充）",
+          "4.74%（12/11）",
+          "-4bp（較 12/10 的 4.78%）",
+          "U.S. Treasury Daily Treasury Par Yield Curve Rates；非 Yahoo 指定代號。"
+        ],
+        [
+          "美元指數（Yahoo DX-Y.NYB）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得完整、可保存 Yahoo 快照。"
+        ],
+        [
+          "VIX（Yahoo ^VIX）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得完整、可保存 Yahoo 快照。"
+        ],
+        [
+          "聯邦基金期貨（Yahoo ZQ=F）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "無完整可保存 Yahoo 快照；不轉換為 FedWatch 機率。"
+        ],
+        [
+          "當期聯邦基金期貨（Yahoo ZQZ26.CBT）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "無完整可保存 Yahoo 快照；不以第三方數字冒充 Yahoo。"
+        ],
+        [
+          "SOFR 期貨（Yahoo SR1=F）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得完整、可保存 Yahoo 快照。"
+        ],
+        [
+          "SOFR 期貨（Yahoo SR3=F）",
+          "無可核驗快照",
+          "無可核驗快照",
+          "本輪未取得完整、可保存 Yahoo 快照。"
+        ]
+      ],
+      "analysis": "擷取於 12/15 09:08 台北（12/14 20:08 EST）。資料可得性不足以支持跨資產日變動或聯準會因果歸因；2 年期為明確標示的官方補充。"
+    },
+    {
+      "title": "Fed Watch｜利率路徑與 FedWatch",
+      "icon": "📈",
+      "content": "【原始方法】CME 說明，FedWatch 以 30-Day Fed Funds（ZQ）期貨價格、月平均 EFFR、會議日前後日數與離散利率情境推估機率。\n\n【二手讀值】CME 的即時嵌入機率表本輪不能以可保存形式取得。SOG Capital 的頁面標示 12/12 GMT 更新並具名引用 CME FedWatch：其 1 月會議欄為升息 80.4%、不變 19.6%、降息 0%。此為二手引用而非 CME 原始讀值；文章發布／更新時間也早於本報擷取時間。\n\n【交叉檢核】本輪沒有第二個獨立、可核驗的當前市場定價訊號；其他以 CME 期貨衍生的讀值與該引用同源，不能稱為獨立交叉驗證。Yahoo ZQ、特定 ZQ 合約與 SOFR 均無快照，且即使可得，未明示完整到期月、日數與 EFFR 假設時也不自行換算精確 FedWatch 機率。"
+    },
+    {
+      "title": "Fed Watch｜官員立場追蹤（2026 實際投票委員）",
+      "icon": "🗣️",
+      "type": "table",
+      "headers": [
+        "委員／職位",
+        "投票權",
+        "立場標示",
+        "最近可核驗談話／異議／投票（日期）",
+        "來源連結與判定理由"
+      ],
+      "rows": [
+        [
+          "Kevin Warsh／理事會主席、FOMC 主席",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：FOMC 12–0 升息 25bp 至 4.00%–4.25%。",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm；正式決議優先。"
+        ],
+        [
+          "John C. Williams／紐約聯儲總裁、副主席",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未見新個人利率談話。",
+          "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
+        ],
+        [
+          "Michael S. Barr／理事",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上；不將個人立場等同委員會共識。"
+        ],
+        [
+          "Michelle W. Bowman／理事、副主席（監管）",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；12/15 的談話與證詞排在本報窗口後。",
+          "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        ],
+        [
+          "Lisa D. Cook／理事",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；12/11 金融穩定演說未提供近期利率訊號。",
+          "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+        ],
+        [
+          "Beth M. Hammack／克里夫蘭聯儲總裁",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
+        ],
+        [
+          "Philip N. Jefferson／理事、副主席",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上。"
+        ],
+        [
+          "Neel Kashkari／明尼阿波利斯聯儲總裁",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上。"
+        ],
+        [
+          "Lorie K. Logan／達拉斯聯儲總裁",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上。"
+        ],
+        [
+          "Anna Paulson／費城聯儲總裁",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上。"
+        ],
+        [
+          "Jerome H. Powell／理事",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；窗口未更新。",
+          "同上。"
+        ],
+        [
+          "Christopher J. Waller／理事",
+          "有",
+          "委員會共識：鷹派／緊縮（未更新）",
+          "12/9：參與 12–0 升息；12/11 支付議題討論未提供近期利率訊號。",
+          "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        ]
+      ],
+      "analysis": "名單依 Fed 公布的 2026 Committee Members。12/9 聲明只載明 12–0，未逐名列票；因此本表只記錄委員會共識與最後可核驗投票結果，不虛構個別票位。"
+    },
+    {
+      "title": "Fed Watch｜市場影響",
+      "icon": "🌐",
+      "content": "【可核驗事實】指定 Yahoo 美債、美元、VIX、聯邦基金與 SOFR 期貨欄位均無完整可保存快照。官方財政部資料顯示 12/11 的 2 年期殖利率較前日低 4bp，但單一品種變動不足以歸因於 Fed。\n\n【來源觀點】SOG Capital 的二手 CME FedWatch 引用把 1 月再升息列為主情境；這不是 FOMC 決定，亦非跨資產因果證據。\n\n【情境分析】若 11 月 PPI 高於市場預期，短端殖利率與美元可能獲支撐，而高久期美股、黃金及主要風險資產的估值壓力可能增加；若數據低於預期，方向可能相反。長端美債仍同受期限溢酬、供給與全球避險需求影響。本段為條件分析，非對當日行情的歸因。"
+    },
+    {
+      "title": "Fed Watch｜未來重要日期",
+      "icon": "📅",
+      "type": "table",
+      "headers": [
+        "日期／時間（美東；台北）",
+        "事件",
+        "官方來源與意義"
+      ],
+      "rows": [
+        [
+          "12/15 08:30 EST；12/15 21:30",
+          "11 月 PPI",
+          "BLS；https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        ],
+        [
+          "12/16 09:15 EST；12/16 22:15",
+          "G.17 工業生產與產能利用率",
+          "Federal Reserve；https://www.federalreserve.gov/newsevents/2026-December.htm"
+        ],
+        [
+          "12/23 08:30 EST；12/23 21:30",
+          "11 月 Personal Income and Outlays／PCE",
+          "BEA；https://www.bea.gov/news/schedule/full"
+        ],
+        [
+          "12/30 14:00 EST；12/31 03:00",
+          "12/8–9 FOMC 會議紀要",
+          "Federal Reserve；https://www.federalreserve.gov/newsevents/2026-December.htm"
+        ],
+        [
+          "2027/1/26–27（決策 1/27 14:00 EST）",
+          "下一次 FOMC 例會",
+          "Federal Reserve；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        ]
+      ],
+      "analysis": "12 月美東為 EST，台北較美東快 13 小時；發布日期與時間僅依官方日程呈列。"
+    },
+    {
+      "title": "Fed Watch｜資料來源與取用規則",
+      "icon": "🔗",
+      "type": "news",
+      "items": [
+        {
+          "headline": "Federal Reserve｜12/9 FOMC 聲明與實施說明",
+          "content": "政策事實最高優先：12–0 升息 25bp 至 4.00%–4.25%；IORB 4.15%，均自 12/10 起生效。",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "tags": [
+            "官方",
+            "FOMC"
+          ]
+        },
+        {
+          "headline": "Federal Reserve｜12 月行事曆",
+          "content": "核驗 12/14 例行統計發布及 12/15 Bowman 談話／證詞排程；本報窗口尚未把後者視為已發表。",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+          "tags": [
+            "官方",
+            "行事曆"
+          ]
+        },
+        {
+          "headline": "BLS｜PPI 與 12 月發布日程",
+          "content": "11 月 PPI 預定 12/15 08:30 EST，擷取時尚未發布。",
+          "url": "https://www.bls.gov/ppi/",
+          "tags": [
+            "官方",
+            "PPI"
+          ]
+        },
+        {
+          "headline": "BEA｜發布日程",
+          "content": "11 月 Personal Income and Outlays／PCE 預定 12/23 08:30 EST。",
+          "url": "https://www.bea.gov/news/schedule/full",
+          "tags": [
+            "官方",
+            "PCE"
+          ]
+        },
+        {
+          "headline": "U.S. Treasury｜每日殖利率曲線",
+          "content": "12/11 2 年期 4.74%，較 12/10 的 4.78% 低 4bp；僅作明確標示的官方補充。",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=5&type=daily_treasury_yield_curve",
+          "tags": [
+            "官方",
+            "殖利率"
+          ]
+        },
+        {
+          "headline": "Yahoo Finance｜指定市場代號",
+          "content": "^IRX、^FVX（5 年，非 2 年）、^TNX、^TYX、DX-Y.NYB、^VIX、ZQ=F、ZQZ26.CBT、SR1=F、SR3=F：本輪沒有完整可保存快照，絕不以估計值替代。",
+          "url": "https://finance.yahoo.com/quote/%5EIRX/",
+          "tags": [
+            "行情",
+            "限制"
+          ]
+        },
+        {
+          "headline": "CME Group｜FedWatch 方法與工具",
+          "content": "以 30-Day Fed Funds 期貨與明示假設估計機率；原始即時表不可保存時，不捏造 CME 機率。",
+          "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+          "tags": [
+            "原始方法",
+            "限制"
+          ]
+        },
+        {
+          "headline": "SOG Capital｜Macro Policy Tracker",
+          "content": "頁面標示 12/12 GMT 更新、具名引用 CME FedWatch 的二手讀值；僅作方向參考，非 CME 原始表且不可獨立交叉驗證。",
+          "url": "https://www.sogcap.com/tracker.html",
+          "tags": [
+            "市場輔助",
+            "二手引用"
+          ]
+        }
+      ]
     }
   ]
 }
