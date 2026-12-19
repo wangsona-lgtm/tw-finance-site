@@ -1,7 +1,6 @@
-
 {
-  "updated": "2026-12-18T17:18:31.725319",
-  "today": "20261218",
+  "updated": "2026-12-19T22:03:14.819228",
+  "today": "20261219",
   "institution": {
     "date": "20261218",
     "dealer_self": {
@@ -15,13 +14,13 @@
       "diff": -1156898395
     },
     "trust": {
-      "buy": 75915755288,
-      "sell": 77966352823,
-      "diff": -2050597535
+      "buy": 77017785288,
+      "sell": 78100257823,
+      "diff": -1082472535
     },
     "foreign": {
-      "buy": 472520699159,
-      "sell": 451749840952,
+      "buy": 488326664632,
+      "sell": 467555806425,
       "diff": 20770858207
     },
     "dealer": {
@@ -46,41 +45,41 @@
   },
   "futures": {
     "note": "期貨(全部合約) Net OI per TAIFEX",
-    "last_seen_date": "2026/12/17",
-    "foreign_tx_net": "-256,093",
-    "total_inst_futures_net": "-255,492"
+    "last_seen_date": "2026/12/18",
+    "foreign_tx_net": "-268,734",
+    "total_inst_futures_net": "-266,043"
   },
   "institutional_oi": {
-    "date": "20261217",
+    "date": "20261218",
     "items": [
       {
         "name": "dealer",
-        "futures_long": 123737,
-        "futures_short": 251712,
-        "futures_net": -127975,
-        "options_long": 47876,
-        "options_short": 34035,
-        "options_net": 13841
+        "futures_long": 129709,
+        "futures_short": 256335,
+        "futures_net": -126626,
+        "options_long": 35279,
+        "options_short": 26921,
+        "options_net": 8358
       },
       {
         "name": "trust",
-        "futures_long": 132384,
-        "futures_short": 3808,
-        "futures_net": 128576,
+        "futures_long": 133144,
+        "futures_short": 3827,
+        "futures_net": 129317,
         "options_long": 135,
-        "options_short": 25915,
-        "options_net": -25780
+        "options_short": 25259,
+        "options_net": -25124
       },
       {
         "name": "foreign",
-        "futures_long": 239826,
-        "futures_short": 495919,
-        "futures_net": -256093,
-        "options_long": 49780,
-        "options_short": 33258,
-        "options_net": 16522
+        "futures_long": 245271,
+        "futures_short": 514005,
+        "futures_net": -268734,
+        "options_long": 44413,
+        "options_short": 26369,
+        "options_net": 18044
       }
     ]
   },
   "error": null
-}
+}
