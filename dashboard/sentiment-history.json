@@ -1,4 +1,3 @@
-
 [
   {
     "date": "2026-10-12",
@@ -352,12 +351,12 @@
     "date": "2026-12-18",
     "inst": {
       "foreign": 20770858207,
-      "investment_trust": -2050597535,
+      "investment_trust": -1082472535,
       "dealer_total": 1781352428
     },
     "pc_ratio": 89.17,
     "pc_oi_ratio": 38.01,
-    "futures_foreign_net": "-256,093",
-    "futures_total_net": "-255,492"
+    "futures_foreign_net": "-268,734",
+    "futures_total_net": "-266,043"
   }
-]
+]
