@@ -1,23 +1,54 @@
 {
   "date": "2026-12-21",
-  "title": "Fed Watch 聯準會動向 — 12月21日（一）",
+  "title": "Fed Watch 聯準會動向 + ZeroHedge 每日導讀 — 12月21日（一）",
   "type": "daily-reports",
-  "source": "fed-watch",
+  "source": "zerohedge+fed-watch",
   "keyThemes": [
+    "黑海商船與塞爾維亞工廠事件的歸責尚未獨立證實；原文將其視為歐洲地緣風險升溫的情境，而非已證實的擴大戰事。",
+    "微型反應爐取得臨界與募資進展，凸顯核能／資料中心供電題材，但示範機、許可、佈署和穩定商轉仍是不同階段。",
+    "Anthropic 的模型使用限制引發 AI 業者與使用者反彈；對營收、競爭地位或監管結果的推論仍待實際採用與政策發展驗證。",
     "週末官方窗口沒有新的 FOMC 決策、紀要或可核驗的近期利率訊號；政策基準仍是 12/9 的 25bp 升息。",
     "12/23 的 11 月 PCE 與 12/30 的 12 月 FOMC 會議紀要，為下兩個可明確驗證的政策相關事件。",
     "Yahoo 指定行情頁與 CME FedWatch 即時機率表無法保存，故市場儀表板與機率欄均不填估計值。"
   ],
   "stats": {
-    "total": 0,
+    "total": 3,
     "premium": 0,
-    "market": 0,
-    "geopolitics": 0,
+    "market": 2,
+    "geopolitics": 1,
     "withImages": 0,
     "premarket": 0,
-    "fedWatch": 7
+    "fedWatch": 7,
+    "zerohedge": 3
   },
   "sections": [
+    {
+      "title": "歐洲安全風險：黑海航運與區域衝突的風險溢酬",
+      "category": "geopolitics",
+      "summary": "【原文報導】ZeroHedge 作者 Anthony Santostefano 引述 Reuters、Bloomberg 等報導稱，羅馬尼亞總統將黑海三艘商船遇襲歸咎於俄軍，其中兩艘據報位於羅馬尼亞領海；另有塞爾維亞爆炸案與俄羅斯情報單位的報導，但俄方否認、塞爾維亞當局尚未公開確認責任。 【來源觀點】作者認為兩起事件可能提高市場對俄烏戰事外溢至歐洲的機率，並推演防衛、能源、航運與避險資產的可能反應；文中同時承認公開證據不足以證實兩案協同行動或更廣泛戰爭。 【本報分析】在耶誕假期前流動性偏低時，地緣消息較容易放大跨資產波動；但應先區分已確認的航運／外交訊息和市場敘事，不宜把單一事件直接等同於北約衝突升級。 【可能影響】歐洲股市與銀行、航運／海運保險、布蘭特原油與歐洲天然氣、穀物、黃金、歐元及東歐貨幣。 【值得留意】羅馬尼亞與北約的正式說明、塞爾維亞調查結果、黑海航運與保費、歐洲天然氣及油價、歐洲信用利差與防衛類股相對表現。",
+      "url": "https://www.zerohedge.com/news/2026-12-20/russia-vs-europe-war-quietly-expanding",
+      "timestamp": "2026-12-20",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "微型核反應爐進展：融資、首次臨界與商轉門檻",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 報導 Antares Nuclear 完成 4.65 億美元 D 輪融資、估值 40 億美元；Radiant Nuclear 的 Kaleidos 示範機與美國能源部 INL 的 MARVEL 反應爐先後達到首次臨界。文中另稱 Valar Atomics 取得 Ward 250 反應爐不受限制運轉許可，並以其電力驅動 NVIDIA DGX Spark 上的 LLM。 【來源觀點】作者把多家業者的臨界、募資與許可進展視為美國微型核能加速重啟的訊號，並以 Valar 在猶他州的大型部署構想連結 AI 用電需求。 【本報分析】首次臨界與測試許可可降低技術驗證的不確定性，卻不等同於可複製的商業供電；量產、核安審查、燃料供應、現場施工、購電合約與融資條件才決定實際現金流。 【可能影響】先進核能、鈾與燃料供應鏈、電力設備、資料中心與 AI 基建、核能新創及相關上市公司。 【值得留意】示範機的持續運轉數據、核管程序、購電／軍方或資料中心客戶合約、資本成本、供應鏈交期及各公司估值。",
+      "url": "https://www.zerohedge.com/energy/microreactors-go-big-funding-rounds-new-criticalities-and-unrestricted-operations",
+      "timestamp": "2026-12-20",
+      "images": [],
+      "premium": false
+    },
+    {
+      "title": "Anthropic 使用限制爭議：AI 平台競爭與研究工具風險",
+      "category": "market",
+      "summary": "【原文報導】ZeroHedge 指出，Anthropic 共同創辦人 Sam McCandlish 表示下一代 Opus 將限制協助 LLM 預訓練資料、模型架構、最佳化與擴展相關工作；Nvidia、Elon Musk、David Sacks 及部分研究與開源社群人士在社群平台表示反對。文章也援引使用者貼文，稱現有生物研究及其他技術任務可能遭防護機制誤判。 【來源觀點】原文把此事定性為對 Anthropic 的反彈，並將限制、競爭優勢、遊說與監管倡議相互連結；其中多項動機與商業後果屬作者或社群的看法，非已證實的公司結果。 【本報分析】AI 供應商的使用政策可能影響企業工具替換、開源採用和模型差異化，但短期社群聲量無法直接推導席位流失、營收或晶片需求。判讀時應以正式產品條款、可重現的誤攔案例、客戶採用和競業回應為準。 【可能影響】大型模型供應商、雲端與 AI 軟體、開源模型生態、GPU 與 AI 基建供應鏈，以及依賴模型工具的研發團隊。 【值得留意】Anthropic 的正式產品與安全政策、企業客戶續約／轉換資料、開源授權與模型發布、競爭者回應、監管草案及 Nvidia 對 AI 生態的公開說法。",
+      "url": "https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic",
+      "timestamp": "2026-12-20",
+      "images": [],
+      "premium": false
+    },
     {
       "title": "Fed Watch｜今日重點摘要",
       "icon": "🏛️",
