@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "title": "Fed Watch 聯準會動向 — 12月25日（五）",
+  "type": "daily-reports",
+  "source": "fed-watch",
+  "keyThemes": [
+    "11 月 PCE 顯示整體 PCE 物價月增 0.1%、年增 3.8%，核心 PCE 月增 0.2%、年增 3.4%。",
+    "12/24–25 為聯邦假日；Fed 已公告原定統計發布延至 12/28，未見新的 FOMC 決策、紀要或利率談話。",
+    "Yahoo 指定行情與 CME FedWatch 即時機率表仍無可保存快照，故不填估計值或倒推機率。"
+  ],
+  "stats": { "total": 0, "premium": 0, "market": 0, "geopolitics": 0, "withImages": 0, "premarket": 0, "zerohedge": 0, "fedWatch": 7 },
+  "sections": [
+    {
+      "title": "Fed Watch｜今日重點摘要",
+      "icon": "🏛️",
+      "content": "【已確認事實】擷取於 2026-12-25 11:18 台北（12/24 22:18 EST）。BEA 在 12/23 08:30 EST 發布的 11 月 Personal Income and Outlays 顯示：PCE 物價指數月增 0.1%、年增 3.8%；核心 PCE 月增 0.2%、年增 3.4%；實質 PCE 月增 0.3%。此為前次 12/23 報告擷取後發布的遺漏更新，非本次嚴格 24 小時窗口內的新數據。Fed 官方月曆載明 12/24 政府機關關閉、例行統計發布延至 12/28，12/25 為聖誕節；本窗口未見新 FOMC 決策、紀要、SEP、利率相關官員談話或指定 BLS 數據。政策基準仍為 12/9 FOMC 以 12–0 將目標區間調升 25bp 至 4.00%–4.25%。\n\n【來源觀點】本窗口未取得可保存、可歸因於新 Fed 行動的可靠媒體市場觀點，故不以二手敘事補足。\n\n【本報分析】核心 PCE 年增仍為 3.4%，與 2% 目標有明顯距離；但單月整體與核心變動較溫和。應以後續就業、CPI／PPI、12/30 FOMC 紀要與 1 月會議資料共同判讀，不能由單月讀值推定下一次決策。"
+    },
+    {
+      "title": "Fed Watch｜即時市場儀表板",
+      "icon": "📊",
+      "type": "table",
+      "headers": ["項目／指定代號", "可核驗快照（擷取時間）", "日變動", "來源／限制"],
+      "rows": [
+        ["3 個月殖利率（Yahoo ^IRX）", "無可核驗快照", "無可核驗快照", "Yahoo 指定報價頁不可由本環境保存；不以估計值替代。"],
+        ["5 年殖利率（Yahoo ^FVX）", "無可核驗快照", "無可核驗快照", "^FVX 為 5 年期，非 2 年期；Yahoo 指定頁無可保存快照。"],
+        ["10 年殖利率（Yahoo ^TNX）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["30 年殖利率（Yahoo ^TYX）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["2 年殖利率（可靠補充）", "無可核驗快照", "無可核驗快照", "本輪未取得有時間戳、可保存的可靠補充；不以舊值填補。"],
+        ["美元指數（Yahoo DX-Y.NYB）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["VIX（Yahoo ^VIX）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["聯邦基金期貨（Yahoo ZQ=F）", "無可核驗快照", "無可核驗快照", "不以其他來源數值冒充 Yahoo；不倒推精確 FedWatch 機率。"],
+        ["當期聯邦基金期貨（Yahoo ZQZ26.CBT）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["SOFR 期貨（Yahoo SR1=F）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"],
+        ["SOFR 期貨（Yahoo SR3=F）", "無可核驗快照", "無可核驗快照", "Yahoo 指定頁無可保存快照。"]
+      ],
+      "analysis": "擷取於 2026-12-25 11:18 台北（12/24 22:18 EST）。Yahoo Finance 的指定行情頁（^IRX、^FVX、^TNX、^TYX、DX-Y.NYB、^VIX、ZQ=F、ZQZ26.CBT、SR1=F、SR3=F）無法由本環境保存，故不報估計值。"
+    },
+    {
+      "title": "Fed Watch｜利率路徑與 FedWatch",
+      "icon": "📈",
+      "content": "【原始方法】CME FedWatch 以 30-Day Fed Funds（ZQ）期貨價格所隱含的月平均有效聯邦基金利率，結合會議日前後日數與利率情境推算機率。\n\n【可得讀值與限制】CME FedWatch 的說明／方法頁可驗證，但即時嵌入機率表本輪不可保存；本窗口亦未找到具時間戳、可核驗的二手 CME 引用。因此不報精確機率，也不將 ZQ 或 SOFR 轉換為機率。\n\n【交叉檢核】Yahoo ZQ／特定 ZQ 合約與 SOFR 快照均不可保存，未取得兩個獨立、可核驗的當前方向訊號；結論為「未完成交叉驗證」。"
+    },
+    {
+      "title": "Fed Watch｜官員立場追蹤（2026 實際投票委員）",
+      "icon": "🗣️",
+      "type": "table",
+      "headers": ["委員／職位", "投票權", "立場標示", "最近可核驗談話／異議／投票（日期）", "來源連結與判定理由"],
+      "rows": [
+        ["Kevin Warsh／理事會主席、FOMC 主席", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：FOMC 以 12–0 升息 25bp 至 4.00%–4.25%。", "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm；正式決議優先，聲明未逐名列票。"],
+        ["John C. Williams／紐約聯儲總裁、副主席", "有", "偏鷹／緊縮（未更新）", "12/15：稱通膨趨勢尚未朝目標方向移動、經濟轉強；其展望假設明年可能還需進一步緊縮。", "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215；紐約聯儲官方談話。"],
+        ["Michael S. Barr／理事", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Michelle W. Bowman／理事、副主席（監管）", "有", "偏鷹／緊縮（未更新）", "12/18 監管／社區銀行談話無新近期利率訊號；保留 12/16 最近明示政策訊號。", "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm；12/18 非貨幣政策談話。"],
+        ["Lisa D. Cook／理事", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Beth M. Hammack／克里夫蘭聯儲總裁", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Philip N. Jefferson／理事、副主席", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Neel Kashkari／明尼阿波利斯聯儲總裁", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Lorie K. Logan／達拉斯聯儲總裁", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Anna Paulson／費城聯儲總裁", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Jerome H. Powell／理事", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"],
+        ["Christopher J. Waller／理事", "有", "委員會共識：偏鷹／緊縮（未更新）", "12/9：參與 12–0 升息；本窗口未更新。", "https://www.federalreserve.gov/monetarypolicy/fomc.htm"]
+      ],
+      "analysis": "名單依 Fed 公布的 2026 Committee Members。12/9 聲明僅載 12–0，未逐名列票；本窗口未見新投票、異議或可核驗的個人利率訊號。個人立場與委員會共識已分開標示。"
+    },
+    {
+      "title": "Fed Watch｜市場影響",
+      "icon": "🌐",
+      "content": "【來源支持的市場觀察】本窗口未見新的 FOMC 行動或可保存的可靠媒體報導，足以將美債、美元、美股、黃金或主要風險資產走勢直接歸因於 Fed。\n\n【可核驗限制】Yahoo 指定的美債、美元、VIX、ZQ 與 SOFR 快照不可保存；黃金與主要風險資產亦未取得完整即時快照，故不填數值。\n\n【情境分析】若後續就業、CPI／PPI或 FOMC 紀要強化通膨壓力訊號，短端殖利率與美元可能受支撐，長久期美股、黃金及主要風險資產的估值波動可能加大；若數據顯著降溫，方向可能相反。長端美債亦受期限溢酬、供給與避險需求影響，不能單獨歸因於 Fed。"
+    },
+    {
+      "title": "Fed Watch｜未來重要日期",
+      "icon": "📅",
+      "type": "table",
+      "headers": ["日期／時間（美東；台北）", "事件", "官方來源與意義"],
+      "rows": [
+        ["12/30 14:00 EST；12/31 03:00 台北", "12/8–9 FOMC 會議紀要", "Federal Reserve；https://www.federalreserve.gov/newsevents/2026-December.htm"],
+        ["2027/1/8 08:30 EST；1/8 21:30 台北", "12 月 Employment Situation／NFP", "BLS；https://www.bls.gov/schedule/2027/01_sched_list.htm"],
+        ["2027/1/13 08:30 EST；1/13 21:30 台北", "12 月 CPI", "BLS；https://www.bls.gov/schedule/2027/01_sched_list.htm"],
+        ["2027/1/14 08:30 EST；1/14 21:30 台北", "12 月 PPI", "BLS；https://www.bls.gov/schedule/2027/01_sched_list.htm"],
+        ["2027/1/26–27；決策 1/27 14:00 EST（1/28 03:00 台北）", "下一次 FOMC", "Federal Reserve；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"],
+        ["2027/1/28 08:30 EST；1/28 21:30 台北", "12 月 Personal Income and Outlays／PCE", "BEA；https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"],
+        ["2027/3/16–17；3/17 決策 14:00 EDT（3/18 02:00 台北）", "FOMC＋SEP", "Federal Reserve；https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"]
+      ],
+      "analysis": "美東 12 月與 1 月為 EST、台北快 13 小時；3 月為 EDT、台北快 12 小時。日期與時間均依官方日程。"
+    },
+    {
+      "title": "Fed Watch｜資料來源與取用規則",
+      "icon": "🔗",
+      "type": "news",
+      "items": [
+        { "headline": "Federal Reserve｜12 月月曆與休市公告", "content": "12/24 政府機關關閉，原定統計發布延至 12/28；12/25 為聖誕節。FOMC 會議紀要排定 12/30 14:00 EST。", "url": "https://www.federalreserve.gov/newsevents/2026-December.htm", "tags": ["官方", "窗口核驗"] },
+        { "headline": "Federal Reserve｜12/9 FOMC 聲明", "content": "政策事實最高優先：12–0 升息 25bp 至 4.00%–4.25%。", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "tags": ["官方", "FOMC"] },
+        { "headline": "BEA｜11 月 Personal Income and Outlays", "content": "12/23 發布：整體 PCE 物價月增 0.1%、年增 3.8%，核心月增 0.2%、年增 3.4%。", "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026", "tags": ["官方", "PCE"] },
+        { "headline": "BLS｜12 月發布日程", "content": "CPI、PPI、就業發布日期與節日安排以 BLS 日程為準。", "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm", "tags": ["官方", "日程"] },
+        { "headline": "Federal Reserve｜FOMC 會議日程", "content": "2027/1/26–27 與 3/16–17（含 SEP）等會期，以官方會議日程為準。", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "tags": ["官方", "日程"] },
+        { "headline": "Yahoo Finance｜指定行情代號", "content": "本報採 ^IRX、^FVX（5 年）、^TNX、^TYX、DX-Y.NYB、^VIX、ZQ=F、ZQZ26.CBT、SR1=F、SR3=F；本輪無可保存快照。", "url": "https://finance.yahoo.com/quote/%5EIRX/", "tags": ["行情", "限制"] },
+        { "headline": "CME Group｜FedWatch 工具與方法", "content": "CME 說明 FedWatch 以 30-Day Fed Funds futures 價格隱含機率；即時表格不可保存時，揭露限制而不捏造數字。", "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html", "tags": ["原始方法", "限制"] }
+      ]
+    }
+  ]
+}

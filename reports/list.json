@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-25",
+    "file": "tw-finance-site/reports/2026-12-25.json",
+    "title": "Fed Watch 聯準會動向 — 12月25日（五）",
+    "dayOfWeek": "五"
+  },
+  {
     "date": "2026-12-23",
     "file": "tw-finance-site/reports/2026-12-23.json",
     "title": "Fed Watch 聯準會動向 + ZeroHedge 每日導讀 — 12月23日（三）",
