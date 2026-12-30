@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-10-15",
-    "inst": {
-      "foreign": -302555484058,
-      "investment_trust": 29283279451,
-      "dealer_total": -95823384722
-    },
-    "pc_ratio": 74.99,
-    "pc_oi_ratio": 60.84,
-    "futures_foreign_net": "-593,906",
-    "futures_total_net": "-822,502"
-  },
-  {
     "date": "2026-10-16",
     "inst": {
       "foreign": -46147162837,
@@ -358,5 +346,17 @@
     "pc_oi_ratio": 59.95,
     "futures_foreign_net": "-263,179",
     "futures_total_net": "-277,929"
+  },
+  {
+    "date": "2026-12-30",
+    "inst": {
+      "foreign": -16440980663,
+      "investment_trust": 1960105129,
+      "dealer_total": 6404985324
+    },
+    "pc_ratio": 130.06,
+    "pc_oi_ratio": 63.76,
+    "futures_foreign_net": "-261,788",
+    "futures_total_net": "-287,921"
   }
 ]
