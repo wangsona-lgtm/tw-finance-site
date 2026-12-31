@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-30T22:31:26.639955",
-  "today": "20261230",
+  "updated": "2026-12-31T22:05:02.337351",
+  "today": "20261231",
   "institution": {
-    "date": "20261230",
+    "date": "20261231",
     "dealer_self": {
-      "buy": 9640437012,
-      "sell": 3024854067,
-      "diff": 6615582945
+      "buy": 4458256025,
+      "sell": 3236134479,
+      "diff": 1222121546
     },
     "dealer_hedge": {
-      "buy": 2325844442,
-      "sell": 2536442063,
-      "diff": -210597621
+      "buy": 2482059295,
+      "sell": 1773619799,
+      "diff": 708439496
     },
     "trust": {
-      "buy": 21015463522,
-      "sell": 19055358393,
-      "diff": 1960105129
+      "buy": 39601290606,
+      "sell": 39995837163,
+      "diff": -394546557
     },
     "foreign": {
-      "buy": 170642924336,
-      "sell": 187083904999,
-      "diff": -16440980663
+      "buy": 189150952278,
+      "sell": 210622199264,
+      "diff": -21471246986
     },
     "dealer": {
       "buy": 0,
@@ -29,55 +29,55 @@
       "diff": 0
     },
     "dealer_total": {
-      "buy": 11966281454,
-      "sell": 5561296130,
-      "diff": 6404985324
+      "buy": 6940315320,
+      "sell": 5009754278,
+      "diff": 1930561042
     }
   },
   "pc_ratio": {
-    "date": "20261229",
-    "call_vol": 146146,
-    "put_vol": 190083,
-    "pc_vol_ratio": 130.06,
-    "call_oi": 99248,
-    "put_oi": 63276,
-    "pc_oi_ratio": 63.76
+    "date": "20261230",
+    "call_vol": 326291,
+    "put_vol": 238720,
+    "pc_vol_ratio": 73.16,
+    "call_oi": 69723,
+    "put_oi": 31962,
+    "pc_oi_ratio": 45.84
   },
   "futures": {
     "note": "期貨(全部合約) Net OI per TAIFEX",
-    "last_seen_date": "2026/12/29",
-    "foreign_tx_net": "-261,788",
-    "total_inst_futures_net": "-287,921"
+    "last_seen_date": "2026/12/30",
+    "foreign_tx_net": "-251,225",
+    "total_inst_futures_net": "-295,242"
   },
   "institutional_oi": {
-    "date": "20261229",
+    "date": "20261230",
     "items": [
       {
         "name": "dealer",
-        "futures_long": 160153,
-        "futures_short": 317949,
-        "futures_net": -157796,
-        "options_long": 54980,
-        "options_short": 40055,
-        "options_net": 14925
+        "futures_long": 157931,
+        "futures_short": 332995,
+        "futures_net": -175064,
+        "options_long": 33430,
+        "options_short": 27533,
+        "options_net": 5897
       },
       {
         "name": "trust",
-        "futures_long": 135695,
-        "futures_short": 4032,
-        "futures_net": 131663,
+        "futures_long": 135059,
+        "futures_short": 4012,
+        "futures_net": 131047,
         "options_long": 135,
-        "options_short": 28422,
-        "options_net": -28287
+        "options_short": 23182,
+        "options_net": -23047
       },
       {
         "name": "foreign",
-        "futures_long": 312743,
-        "futures_short": 574531,
-        "futures_net": -261788,
-        "options_long": 48040,
-        "options_short": 36877,
-        "options_net": 11163
+        "futures_long": 314714,
+        "futures_short": 565939,
+        "futures_net": -251225,
+        "options_long": 40574,
+        "options_short": 27697,
+        "options_net": 12877
       }
     ]
   },
